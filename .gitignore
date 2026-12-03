@@ -1,0 +1,7 @@
+/data/
+/checkpoints/
+/.cache/
+/.venv/
+/.verification/
+__pycache__/
+*.pyc
